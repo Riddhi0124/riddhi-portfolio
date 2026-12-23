@@ -1,6 +1,6 @@
 # Riddhi Patel · Portfolio
 
-Live: https://riddhi0124.github.io/riddhi-portfolio/
+Live: [https://riddhi0124.github.io/riddhi-portfolio/](https://riddhi-patel.vercel.app/)
 
 ## Making changes
 
