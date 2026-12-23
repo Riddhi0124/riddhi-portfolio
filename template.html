@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Riddhi Patel portfolio</title>
+<meta name="claude:search" content="Magazine-style software engineer portfolio for Riddhi Patel with experience timeline, project boxes with live demos, certificates and a contact form. Animated scrolling with light and dark modes.">
+<meta name="description" content="Riddhi Patel, software engineer looking for full-time new grad roles. Full stack, AI/ML and security automation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,800;1,6..96,500&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<nav>
+  <a class="brand" href="#top">Riddhi Patel</a>
+  <div class="nav-links">
+    <a href="#experience">Experience</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a><button type="button" class="resume-open">Resume</button>
+  </div>
+  <button type="button" id="theme" aria-label="Switch between light and dark mode">
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+  </button>
+</nav>
+
+<header id="top" class="cover">
+  <div class="issue"><span>The portfolio issue</span><span>Software engineer</span><span>Class of 2027</span></div>
+  <h1 class="masthead" aria-label="Riddhi Patel">{{MAST}}</h1>
+  <div class="cover-grid">
+    <div class="lines left">
+      <p class="lead">I build <em id="rotator">internal tools</em><br>that teams actually use.</p>
+      <p class="dropcap">I build production-ready software that solves real problems, from <strong>Poiroot</strong>, an AI-assisted tool that maps vulnerability scans to Infrastructure-as-Code, to a <strong>VS Code extension</strong> and automation that take repetitive work out of building and documenting.</p>
+      <p>My work sits where <strong>AI/ML research</strong> meets <strong>practical engineering</strong>. I care about deterministic guardrails, least-privilege design and features that hold up under real use, and I move comfortably across Python, Java, Kotlin and TypeScript, with React, AWS, Kubernetes and CI/CD.</p>
+      <p>Computer Science and Math senior, seeking new grad software engineering roles.</p>
+      <div class="actions"><a class="btn" href="#experience">See my experience</a><a class="link" href="#contact">Get in touch</a></div>
+    </div>
+    <figure class="portrait">{{PORTRAIT}}</figure>
+    <dl class="lines right">
+      <div><dt data-count="3.84">3.84</dt><dd>GPA out of 4.00</dd></div>
+      <div><dt data-count="4" data-suffix="+">4+</dt><dd>internships and research</dd></div>
+      <div><dt>May 2027</dt><dd>graduation</dd></div>
+      <div><dt data-count="6" data-suffix="+">6+</dt><dd>projects</dd></div>
+    </dl>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true"><div>{{TICKER}}</div></div>
+
+<main>
+<div class="filter rv" role="group" aria-label="Highlight work by skill">
+  <p>Hiring for something specific? Pick a skill to see where I used it.</p>
+  <div>{{FILTERS}}</div>
+  <p id="matches" role="status"></p>
+</div>
+
+<section id="experience">
+  <div class="head rv"><h2>Experience</h2></div>
+  <ol class="jobs">{{JOBS}}</ol>
+  <p class="oss rv">I also contribute to open-source projects, including Social Summer of Code Season 5.</p>
+</section>
+
+<section id="education">
+  <div class="head rv"><h2>Education</h2></div>
+  <div class="jobs">
+    <div class="job rv">
+      <div class="job-side"><div class="logo light"><img src="img/logos/purdue.svg" alt=""></div><p class="date">Expected May 2027</p></div>
+      <div><h3>B.S. Computer Science and Mathematics</h3><p class="co">Purdue University</p>
+      <ul class="bullets"><li>GPA 3.84 / 4.00. Coursework across AI/ML, algorithms, systems and software engineering.</li><li>Undergraduate AI/ML research since January 2025.</li></ul></div>
+    </div>
+    <div class="job rv">
+      <div class="job-side"><div class="logo light"><img src="img/logos/nyit.svg" alt=""></div><p class="date">Sep 2023 to May 2024</p></div>
+      <div><h3>B.S. Computer Science (transferred)</h3><p class="co">New York Institute of Technology <span class="place">· New York, NY</span></p>
+      <ul class="bullets"><li>GPA 3.97 / 4.00. Foundational coursework before transferring to Purdue University.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="head rv"><h2>Projects</h2><p>Every one has a live link. Hosted demos can take a few seconds to wake up.</p></div>
+  <div class="grid">{{PROJECTS}}</div>
+  <p class="more rv"><a class="btn" href="https://github.com/Riddhi0124" target="_blank" rel="noopener">More on my GitHub</a></p>
+</section>
+
+<section id="certificates">
+  <div class="head rv"><h2>Certifications</h2></div>
+  <ul class="certs">{{CERTS}}</ul>
+</section>
+
+<section id="toolkit">
+  <div class="head rv"><h2>The <em>toolkit</em></h2></div>
+  <dl class="skills">{{SKILLS}}</dl>
+</section>
+
+<section id="contact">
+  <h2 class="talk rv">Let's <em>talk.</em></h2>
+  <p class="rv muted">Send me a note and I'll write back.</p>
+  <form id="form" class="rv">
+    <label for="first">First name<input id="first" name="first_name" autocomplete="given-name" required></label>
+    <label for="last">Last name<input id="last" name="last_name" autocomplete="family-name" required></label>
+    <label for="from" class="full">Your email<input id="from" name="email" type="email" autocomplete="email" required></label>
+    <label for="message" class="full">Message<textarea id="message" name="message" rows="4" required></textarea></label>
+    <input id="honey" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn full" type="submit">Send message</button>
+    <p id="status" class="full" role="status"></p>
+  </form>
+  <div class="contact rv">
+    <p><a class="email" href="mailto:riddhip0103@gmail.com">riddhip0103@gmail.com</a></p>
+    <div class="actions">
+      <button type="button" class="link plain" id="copy">Copy email</button>
+      <a class="link" href="https://www.linkedin.com/in/riddhi-patel01/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="link" href="https://github.com/Riddhi0124" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<dialog id="resume" aria-label="Resume">
+  <div class="resume-bar"><a class="btn" id="download" href="Riddhi_Patel_Resume.pdf" download>Download PDF</a><button type="button" class="link plain" id="resume-close">Close</button></div>
+  <p id="resume-status" role="status"></p>
+  <img src="img/resume.jpg" alt="Riddhi Patel's one-page resume">
+</dialog>
+
+<footer><span>© 2026 Riddhi Patel</span><a href="#top">Back to the cover</a></footer>
+
+<div id="cursor" aria-hidden="true"></div>
+<script src="app.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input:not(#honey),textarea').forEach(e=>{was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b){e.value=b;for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))}})})</script>
+</body>
+</html>
